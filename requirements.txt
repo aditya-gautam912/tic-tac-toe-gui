@@ -1,0 +1,3 @@
+# Tkinter ships with standard Python on Windows.
+# PyInstaller is used for executable packaging.
+pyinstaller>=6.0
